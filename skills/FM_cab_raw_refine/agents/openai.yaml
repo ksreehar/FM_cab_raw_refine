@@ -1,0 +1,7 @@
+interface:
+  display_name: "FM CAB Raw Refine"
+  short_description: "Merge split CR rows into clean XLSX."
+  default_prompt: "Use $FM_cab_raw_refine to refine this raw CR workbook into a cleaned XLSX."
+
+policy:
+  allow_implicit_invocation: true

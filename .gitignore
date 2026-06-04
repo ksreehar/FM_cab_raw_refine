@@ -1,0 +1,5 @@
+node_modules/
+outputs/
+*.xlsx
+~$*.xlsx
+.DS_Store
